@@ -1,0 +1,36 @@
+<div class="erp-container">
+  
+  <div class="sidebar">
+    <div class="brand">SmartCompany ERP</div>
+    <ul>
+      <li [class.active]="currentMode === 'customer'" (click)="changeMode('Customer', 'Müşteri Yönetim Asistanı')">
+        👥 Müşteri İlişkileri
+      </li>
+      <li [class.active]="currentMode === 'product'" (click)="changeMode('Product', 'Stok & Ürün Asistanı')">
+        📦 Stok / Ürün Takip
+      </li>
+      <li [class.active]="currentMode === 'financial'" (click)="changeMode('Financial', 'Şirket Finans Finans Asistanı')">
+        📊 Finans & Kar-Zarar
+      </li>
+    </ul>
+  </div>
+
+  <div class="chat-area">
+    <div class="chat-header">
+      <h3>{{ currentTitle }}</h3>
+    </div>
+
+    <div class="chat-history">
+      <div *ngFor="let msg of messages" [ngClass]="['message-bubble', msg.sender]">
+        {{ msg.text }}
+      </div>
+      <div *ngIf="isLoading" class="loading-text">Düşünüyor...</div>
+    </div>
+
+    <div class="chat-input-area">
+      <input type="text" [(ngModel)]="userInput" (keyup.enter)="send()" placeholder="Seçili birime sorun..." />
+      <button (click)="send()">Gönder</button>
+    </div>
+  </div>
+
+</div>
