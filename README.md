@@ -4,6 +4,14 @@ SmartCompanyAI; geleneksel kurumsal kaynak planlama (ERP) verilerini, modern Bü
 
 Proje; kurumsal veritabanındaki verileri (Müşteri İlişkileri, Envanter/Stok, 2020'den Günümüze Finansal Raporlar) güvenli, izole ve soyutlanmış bir şekilde yapay zekaya birer araç (**Tool**) olarak sunar. Kullanıcı arayüzdeki sol menüden hangi departmanı seçerse, sistem ilgili .NET 8 Controller'ı üzerinden sadece o departmana yetkilendirilmiş bir Yapay Zeka Ajanı (**AIAgent**) ayağa kaldırır.
 
+Örnek olarak; Müşteri İlişkileri, Stok / Ürün Takip ve Finans & Kar-Zarar ekranları aşağıdaki gibidir.
+
+<img width="945" height="457" alt="image" src="https://github.com/user-attachments/assets/2c2b9dbd-4b0e-45f4-817b-810e38e28137" />
+
+<img width="945" height="457" alt="image" src="https://github.com/user-attachments/assets/57de49e6-d015-4598-9485-90add3a6b47a" />
+
+<img width="945" height="456" alt="image" src="https://github.com/user-attachments/assets/6d33d7b4-761a-471d-af1b-19ece623faf9" />
+
 ---
 
 ## 🏗 Uygulanan Mimari ve Tasarım Kalıpları (Design Patterns)
