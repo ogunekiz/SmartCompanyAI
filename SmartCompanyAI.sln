@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37411.7
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartCompanyAI.WebAPI", "SmartCompanyAI.WebAPI\SmartCompanyAI.WebAPI.csproj", "{0BCED769-EDD3-4202-AFEF-40679E1D9F2F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartCompanyAI.BLL", "SmartCompanyAI.BLL\SmartCompanyAI.BLL.csproj", "{BAD741B3-4347-4B06-8041-904F680FEAFB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartCompanyAI.DAL", "SmartCompanyAI.DAL\SmartCompanyAI.DAL.csproj", "{364ADEB3-BA7F-4BF5-B791-97BF83803C7B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartCompanyAI.Entity", "SmartCompanyAI.Entity\SmartCompanyAI.Entity.csproj", "{D9BFFD31-DFA7-4FCF-AD27-6B2C6DD3A315}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "SmartCompanyAI.Docker", "SmartCompanyAI.Docker", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		SmartCompanyAI.Docker\docker-compose.yml = SmartCompanyAI.Docker\docker-compose.yml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0BCED769-EDD3-4202-AFEF-40679E1D9F2F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0BCED769-EDD3-4202-AFEF-40679E1D9F2F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0BCED769-EDD3-4202-AFEF-40679E1D9F2F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0BCED769-EDD3-4202-AFEF-40679E1D9F2F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BAD741B3-4347-4B06-8041-904F680FEAFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BAD741B3-4347-4B06-8041-904F680FEAFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BAD741B3-4347-4B06-8041-904F680FEAFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BAD741B3-4347-4B06-8041-904F680FEAFB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{364ADEB3-BA7F-4BF5-B791-97BF83803C7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{364ADEB3-BA7F-4BF5-B791-97BF83803C7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{364ADEB3-BA7F-4BF5-B791-97BF83803C7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{364ADEB3-BA7F-4BF5-B791-97BF83803C7B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9BFFD31-DFA7-4FCF-AD27-6B2C6DD3A315}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9BFFD31-DFA7-4FCF-AD27-6B2C6DD3A315}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9BFFD31-DFA7-4FCF-AD27-6B2C6DD3A315}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9BFFD31-DFA7-4FCF-AD27-6B2C6DD3A315}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D47734A1-E80C-47C8-9E45-4624E456CED2}
+	EndGlobalSection
+EndGlobal
